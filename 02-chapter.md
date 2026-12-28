@@ -390,6 +390,13 @@ Definícia disciplinárneho previnenia v odseku 1 vyžaduje kumulatívne splneni
 
 Disciplinárne konanie
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Asan/2/2021](https://obcan.justice.sk/content/public/item/f1f07e39-ec02-4ef9-936a-5dd9a625bfd0) — 31. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Asan-2-2021.md)
+  > „Uloženie sankcie za konkrétne disciplinárne previnenie je závažným zásahom do sféry práv sťažovateľa, a preto si vyžaduje adekvátne a podrobné zdôvodnenie.“
+  >
+  > „K uloženiu sankcie kasačný súd dodáva, že správne trestanie je založené na individualizácii sankcie vzhľadom na konkrétne okolnosti prípadu, pričom sankcia má plniť preventívnu a odstrašujúcu funkciu.“
+
 ### § 57
 
 > (1) Disciplinárne konanie vykonáva trojčlenný disciplinárny senát vymenovaný predsedom disciplinárnej komisie (§ 74) spomedzi jej členov.
@@ -408,6 +415,18 @@ Disciplinárne konanie
 
 Disciplinárne konanie prebieha pred trojčlenným disciplinárnym senátom, ktorý pre konkrétny prípad vymenúva predseda disciplinárnej komisie spomedzi jej členov (odsek 1) — táto konštrukcia zabezpečuje kolektívne rozhodovanie o vine a treste a zároveň pružnosť pri obsadzovaní senátov podľa aktuálnej potreby a vyťaženosti členov komisie. Podrobnosti procesného postupu zveruje zákon disciplinárnemu poriadku komory ako stavovskému predpisu (odsek 2), ktorý okrem iného upravuje aj mimoriadny mechanizmus zrušenia právoplatného rozhodnutia disciplinárneho senátu predsedníctvom komory, ak bolo vydané v rozpore so zákonom alebo s predpismi komory — ide o akýsi vnútrostavovský dozorový nástroj nad zákonnosťou disciplinárnych rozhodnutí. Odsek 3 určuje okamih vzniku postavenia "disciplinárne obvineného" — nie podaním podnetu či sťažnosti, ale až podaním formálneho návrhu na začatie disciplinárneho konania, čo zodpovedá zásade prezumpcie neviny a bráni predčasnému stigmatizovaniu osoby už vo fáze preverovania podnetu. Odsek 4 upravuje nesenie trov konania — disciplinárne obvinený znáša vlastné trovy, zatiaľ čo komora preddavkuje trovy konania vrátane dokazovania, čo umožňuje konanie viesť aj bez okamžitej finančnej účasti obvineného; ak je však napokon uznaný vinným, odsek 5 mu ukladá povinnosť uhradiť komore paušálne trovy vo výške minimálnej mesačnej mzdy. Odsek 6 upravuje osobitný spôsob výkonu sankcie verejného napomenutia — jeho podstatou je práve verejnosť, teda zverejnenie výroku rozhodnutia (typicky v periodiku komory), čím táto sankcia pôsobí aj ako verejná prevencia a varovanie pre ostatných členov stavu. Odsek 7 zakotvuje subsidiárne použitie všeobecného procesného predpisu na otázky, ktoré disciplinárny poriadok komory alebo zákon výslovne neupravujú, čím sa zabraňuje procesným medzerám.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/75/2014](https://obcan.justice.sk/content/public/item/ec8f4e88-1881-4cde-8e41-5ebcd8bee7ee) — 22. 3. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-75-2014.md)
+  > „Keďže žalobca napáda v podstate rozhodnutie žalovaného o nevylúčení členov disciplinárneho senátu je potrebné konštatovať, že toto rozhodnutie je z dôvodu jeho procesného charakteru a predbežnej povahy vylúčené z prieskumu súdu podľa § 248 písm. a/ O.s.p..“
+  >
+  > „Najvyšší súd Slovenskej republiky dospel zhodne s krajským súdom k právnemu záveru, že napadnuté rozhodnutie je procesným rozhodnutím vydaným podľa § 57 ods. 1 zákona č. 586/2003 Z.z. v spojení s § 9 ods. 3 Disciplinárneho poriadku, ktorým sa rozhoduje procesných právach a týka sa vedenia konania.“
+  *Poznámka:* Rozhodnutie bolo vydané podľa Občianskeho súdneho poriadku (§ 248 písm. a/ O.s.p.).
+- *NS SR* [8Sžo/134/2015](https://obcan.justice.sk/content/public/item/19735f3b-7323-41f3-92e7-51e1276649ad) — 28. 2. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Sžo-134-2015.md)
+  > „Ďalej odvolací súd zistil, že Disciplinárny poriadok Slovenskej advokátskej komory schválený konferenciou advokátov 15. júna 2013, uverejnený vo Vestníku Slovenskej advokátskej komory (ročník 2013, čiastka 33), účinný v čase rozhodovania žalovaného, obsahuje v ustanovení § 41 s názvom rubriky „Doručovanie“, osobitnú (a komplexnú) úpravu doručovania písomností disciplinárne obvinenému alebo disciplinárne odsúdenému a jeho zástupcovi v disciplinárnom konaní.“
+  >
+  > „Krajský súd mal preto pri posudzovaní okamihu doručenia rozhodnutia žalovaného disciplinárne obvinenému (žalobcovi) vychádzať z úpravy doručovania písomností podľa Disciplinárneho poriadku Slovenskej advokátskej komory (§ 41)“
+
 ### § 58
 
 > (1) Disciplinárne konanie sa začína na návrh predsedu revíznej komisie (§ 73) alebo ministra spravodlivosti Slovenskej republiky (ďalej len „navrhovateľ“). Návrh na začatie disciplinárneho konania sa považuje za podaný doručením kancelárii komory. Kancelária komory návrh bezodkladne doručí predsedovi disciplinárnej komisie.
@@ -423,6 +442,13 @@ Disciplinárne konanie prebieha pred trojčlenným disciplinárnym senátom, kto
 > (6) Písomné vyhotovenie rozhodnutia o disciplinárnom previnení obsahuje výrok, odôvodnenie a poučenie o odvolaní. Vo výroku rozhodnutia, ktorým je disciplinárne obvinený uznaný zodpovedným za disciplinárne previnenie, sa uvedie i výrok o povinnosti zaplatiť komore paušálne trovy konania do 15 dní od nadobudnutia právoplatnosti rozhodnutia. Písomné vyhotovenie rozhodnutia sa doručuje disciplinárne obvinenému a navrhovateľovi do vlastných rúk.
 
 Aktívnu legitimáciu na podanie návrhu na začatie disciplinárneho konania má výlučne predseda revíznej komisie komory alebo minister spravodlivosti SR — teda nie samotný klient, ktorý má voči advokátovi výhrady, ani ktorákoľvek iná osoba. Táto koncentrácia iniciačnej právomoci do rúk dvoch subjektov (vnútrostavovského a štátneho dozoru) zabezpečuje, že disciplinárne konania nie sú vystavené zahlteniu neopodstatnenými podnetmi, pričom účasť ministra spravodlivosti zaisťuje aj externú, mimostavovskú kontrolu disciplinárnej praxe komory. Odsek 2 stanovuje dvojúrovňovú prekluzívnu lehotu — subjektívnu deväťmesačnú (od zistenia previnenia navrhovateľom) a objektívnu dvojročnú (od samotného spáchania previnenia) — obe musia byť súčasne zachované, inak právo podať návrh zaniká, čo poskytuje disciplinárne stíhaným osobám primeranú právnu istotu, že staré previnenia nebudú stíhané donekonečna. Odsek 3 zaručuje disciplinárne obvinenému základné procesné práva zodpovedajúce právu na obhajobu — právo brániť sa, vyjadrovať sa a navrhovať dôkazy, ako aj právo zvoliť si obhajcu spomedzi advokátov (s výnimkou advokáta, ktorý je v tej istej veci sám disciplinárne obvinený, čo bráni konfliktu záujmov). Odseky 4 a 5 zakotvujú zásadu zákazu retroaktivity v prospech disciplinárne obvineného, analogickú zásade v trestnom práve — zodpovednosť sa posudzuje podľa predpisov účinných v čase spáchania previnenia, s výnimkou, keď sú neskoršie predpisy pre obvineného priaznivejšie (retroaktivita in mitius), a druh opatrenia musí byť dostupný podľa zákona účinného v čase rozhodovania. Odsek 6 stanovuje formálne náležitosti písomného rozhodnutia (výrok, odôvodnenie, poučenie o odvolaní) a povinnosť doručenia do vlastných rúk obom stranám konania — obvinenému aj navrhovateľovi.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31Dz/28/2022](https://obcan.justice.sk/content/public/item/ace51b54-9579-4de4-894c-e82c7da64881) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31Dz-28-2022.md)
+  > „Minister spravodlivosti nemá okrem návrhového oprávnenia na začatie disciplinárneho konania (§ 58 ods. 1 zákona č. 586/2003 Z. z.“
+  >
+  > „žiadne iné oprávnenia vo vzťahu k vyvodzovaniu disciplinárnej zodpovednosti advokátov. 8. Disciplinárna zodpovednosť advokátov je vyvodzovaná výlučne orgánmi Slovenskej advokátskej komory (§ 58 - 59 zákona o advokácii), pričom rozhodnutia sú preskúmavané nezávislými súdmi.“
 
 ### § 59
 

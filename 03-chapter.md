@@ -109,6 +109,15 @@ SIEDMA ČASŤ
 
 PRECHODNÉ A ZÁVEREČNÉ USTANOVENIA
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Sfk/40/2024](https://obcan.justice.sk/content/public/item/4f58cb3d-5c32-4548-b5be-e824bd5ceb36) — 8. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-40-2024.md)
+  > „Kasačný súd tak predmetnú námietku vyhodnotil ako nedôvodnú a len dôvetkom sa mu vzhľadom na vyššie uvedené v bode 30 žiada doplniť, že advokát je povinný vystupovať správať sa slušne a korektne nielen voči súdom, ale aj iným orgánom verejnej moci, a to v zmysle § 38 Advokátskeho poriadku, ktorý je podľa § 75 ods. 1 zákona č. 586/2003 Z. z. o advokácii záväzný pre všetkých advokátov.“
+- *NS SR* [5Sžf/26/2012](https://obcan.justice.sk/content/public/item/74aea57d-c9a6-466c-b6de-49503ce119a2) — 29. 11. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžf-26-2012.md)
+  > „Najvyšší súd považuje za nanajvýš potrebné pripomenúť žalovanému, že použitie správneho poriadku ako lex generalis pre správne konanie sa predpokladá vo všetkých konaniach, pokiaľ to nie je osobitným zákonom vylúčené [napr. § 75 ods. 3 zákona č. 586/2003 Z. z.“
+  >
+  > „], alebo osobitný zákon neobsahuje vlastnú úpravu daného správnoprocesného inštitútu. Z tohto dôvodu nie je potrebné, aby osobitný zákon v správnom práve, akým zákon o kontrole je, výslovne upravoval použitie správneho poriadku.“
+
 ### § 76
 
 > (1) Komora zriadená podľa tohto zákona je právnym nástupcom Slovenskej advokátskej komory²¹) a Komory komerčných právnikov Slovenskej republiky²²) zriadených podľa doterajších predpisov.
