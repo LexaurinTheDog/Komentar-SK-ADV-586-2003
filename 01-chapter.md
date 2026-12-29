@@ -561,6 +561,13 @@ Odsek 2 rieši situáciu, keď sa medzi komorou určeným zástupcom a klientom 
 
 Odsek 4 rozširuje mechanizmus ochrany klientov aj na prípady definitívneho vyčiarknutia alebo pozastavenia výkonu advokácie samostatne pôsobiaceho advokáta — komora tu má aktívnu, z úradnej moci vykonávanú povinnosť urobiť potrebné opatrenia vrátane určenia náhradného zástupcu a informovania klientov, pričom sa na tento prípad primerane použijú pravidlá o prechode práv a povinností podľa odsekov 2 a 3. Tento mechanizmus je kľúčovým prvkom systémovej ochrany kontinuity právnych služieb a dôvery v advokátsky stav ako celok, nezávisle od osudu konkrétneho advokáta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Tdo/28/2019](https://www.nsud.sk/data/att/00b/639333.852dbe.pdf) — 5. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Tdo-28-2019.md)
+  > „Ak u advokáta, ktorý bol v trestnom konaní ustanovený obvinenému za obhajcu, vznikne akákoľvek prekážka, ktorá mu bráni vo vykonávaní advokácie, je taký advokát povinný túto skutočnosť bezodkladne oznámiť obvinenému a príslušnému orgánu činnému v trestnom konaní, resp. súdu. Za tohto stavu nemôže advokát ustanoviť za svojho zástupcu iného advokáta podľa § 17 zákona č. 586/2003 Z. z. o advokácii, lebo práva a povinnosti vo vzťahu k obvinenému nevznikli u neho na základe zmluvy o poskytovaní právnych služieb, ale rozhodnutím súdu podľa § 40 Trestného poriadku.“
+  >
+  > „Porušenie povinnosti ustanoveného obhajcu nemôže byť na ujmu práv obvineného.“
+
 ### § 18
 
 > Práva a povinnosti advokáta
@@ -675,6 +682,11 @@ Odsek 3 upravuje ekonomický dôvod odstúpenia — neposkytnutie primeraného p
 
 Odsek 5 zakotvuje dôležitú ochrannú povinnosť advokáta aj po odstúpení od zmluvy — počas 15 dní od doručenia oznámenia o odstúpení musí vykonať všetky neodkladné úkony potrebné na ochranu záujmov klienta v zastupovanej veci (typicky podanie odvolania v procesnej lehote, ktorá by inak márne uplynula), ibaže klient sám urobí iné opatrenia alebo výslovne oznámi, že na tejto povinnosti netrvá. Táto povinnosť zabraňuje tomu, aby odstúpenie od zmluvy spôsobilo klientovi procesnú ujmu v dôsledku náhleho prerušenia právneho zastúpenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31Dz/17/2022](https://obcan.justice.sk/content/public/item/df34bc04-9b5a-4e77-a738-8844ae0c912f) — 14. 9. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-31Dz-17-2022.md)
+  > „Vzťah advokáta a klienta sa však vyznačuje osobitným predpokladom dôvery medzi nimi, ktorej narušenie môže viesť až k skončeniu zastúpenia (§ 22 zákona č. 586/2003 Z. z. o advokácii v znení neskorších predpisov).“
+
 ### § 23
 
 > (1)
@@ -768,6 +780,11 @@ Odsek 5 zakazuje dvojité inkaso odmeny v prípadoch, keď advokátovi odmenu uh
 > Ak osobitný zákon neustanovuje inak, odmenu advokátovi ustanovenému alebo určenému z úradnej moci uhradí štát.14a)
 
 Ustanovenie upravuje financovanie právnej pomoci poskytovanej z úradnej moci — teda situácie, keď advokáta klientovi neurčuje jeho vlastná voľba, ale súd či iný orgán (typicky ustanovenie obhajcu ex offo v trestnom konaní podľa Trestného poriadku, alebo ustanovenie zástupcu podľa Občianskeho súdneho poriadku, resp. Civilného sporového poriadku, pri splnení podmienok oslobodenia od súdnych poplatkov a nemožnosti zabezpečiť si zástupcu). V týchto prípadoch odmenu advokátovi hradí štát, pokiaľ osobitný zákon neustanovuje inak (napríklad špecifickú úpravu v zákone o poskytovaní právnej pomoci osobám v materiálnej núdzi cez Centrum právnej pomoci). Toto ustanovenie je nevyhnutným komplementom práva na obhajobu a práva na súdnu ochranu podľa Ústavy SR, keďže zaručuje, že ani nemajetnosť účastníka konania nebráni jeho kvalifikovanému právnemu zastúpeniu — zároveň koreluje so zákazom dvojitého inkasa odmeny podľa § 24 ods. 5.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/31/2016](https://obcan.justice.sk/content/public/item/00610809-aef1-4ca8-bf3d-911e3b3b7a5f) — 16. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-31-2016.md)
+  > „Preto, ak by navrhovateľka nebola so svojou žiadosťou o poskytnutie právnej pomoci podľa zákona č. 327/2005 Z.z. úspešná, môže sa o právnu pomoc v jej veci uchádzať priamo u advokáta. Je namieste upozornenie, že bezplatné poskytnutie právnej pomoci je pre advokáta len možnosťou a záleží výlučne od jeho osobného rozhodnutia, či takéto zastupovanie prijme, pretože v takomto prípade mu nevzniká nárok na odmenu hradenú štátom (§ 25 zákona č. 586/2003 Z.z.).“
 
 ### § 26
 
