@@ -646,6 +646,12 @@ Odsek 3 upravuje mechanizmus cezhraničnej spolupráce medzi komorami v situáci
 
 Ustanovenie zakotvuje všeobecné právo každého na poskytnutie právnych služieb a slobodu výberu advokáta — nejde teda o povinnosť ktoréhokoľvek advokáta akceptovať každého záujemcu, ale o právo záujemcu osloviť ľubovoľného advokáta podľa vlastnej voľby. Odsek 2 zrkadlovo priznáva advokátovi právo poskytnutie právnych služieb odmietnuť (zmluvná sloboda voľby klienta na strane advokáta), okrem prípadov, keď bol na zastupovanie ustanovený podľa osobitných predpisov (napríklad ustanovenie obhajcu ex offo v trestnom konaní alebo procesný opatrovník) — v takom prípade odmietnutie nie je možné, keďže ide o plnenie zákonnej povinnosti, nie o zmluvný vzťah. Toto ustanovenie treba čítať spolu s § 21, ktorý naopak upravuje prípady, keď je advokát povinný poskytnutie služieb odmietnuť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžso/59/2013](https://obcan.justice.sk/content/public/item/cb4afd0f-1b1a-43fb-ac07-cd736556f0ae) — 18. 11. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-59-2013.md)
+  > „Z uvedených právnych noriem ako aj z nasl. ustanovení § 20 a 21 zák. č. 586/2003 Z.z. vyplýva, že advokát po vydaní oprávnenia na výkon advokácie je povinný vždy, s výnimkou zákonných prekážok, poskytovať kedykoľvek a komukoľvek svoje právne služby v medziach definície pojmu výkon advokácie, a s týmto stavom je spojené legálne očakávanie, že za túto činnosť bude poberať zákonom regulovanú odmenu (§ 24 ods. 1 zák. č. 586/2003 Z.z.).“
+  *Poznámka:* Najvyšší súd tu opakuje svoj záväzný právny názor z rozsudku sp. zn. 1 Sžso 7/2009. Rozhodnutie vychádza zo znenia k 30. 6. 2007, v ktorom právo každého na poskytnutie právnych služieb upravoval § 21 ods. 1 (dnes § 20 ods. 1).
+
 ### § 21
 
 > Advokát je povinný odmietnuť poskytnutie právnych služieb, ak

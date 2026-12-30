@@ -43,6 +43,14 @@ Základný ročný príspevok na činnosť komory je zákonom naviazaný na jedn
 
 Prezentácia výkonu advokátskeho povolania a reklama
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/72/2013](https://obcan.justice.sk/content/public/item/647797a8-5e90-43b3-9a9b-62a515c93edd) — 29. 1. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-72-2013.md)
+  > „žalobkyňa nepostupovala v súlade s ust. § 29 ods. 1 zákona č. 586/2003 Z. z. o advokácii, keď riadne a včas nezaplatila príspevok na činnosť“
+  >
+  > „Zároveň odvolací súd poznamenáva, že zo strany žalobkyne išlo v danom prípade o vedomú nedbanlivosť, nakoľko jej boli známe povinnosti vyplývajúce z predpisov komory, teda aj povinnosť zaplatiť do 30. apríla kalendárneho roka povinné príspevky na činnosť komory. Tým, že si nesplnila svoju povinnosť, svojim zavinením konaním sa dopustila disciplinárneho previnenia“
+  *Poznámka:* Rozhodnutie sa týka príspevku za rok 2007; jeho splatnosť (30. apríl) vyplývala z predpisov komory.
+
 ### § 29a
 
 > (1) Advokát je pri výkone povolania aj mimo neho povinný zachovávať vážnosť a dôstojnosť, ktorú vyžaduje postavenie advokáta.

@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [586/2003 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2003/586/)
 
-Vyťažených bolo 26 judikatúrnych téz z 23 miestnych rozhodnutí.
+Vyťažených bolo 29 judikatúrnych téz z 25 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -24,34 +24,22 @@ Vyťažených bolo 26 judikatúrnych téz z 23 miestnych rozhodnutí.
   >
   > „Porušenie povinnosti ustanoveného obhajcu nemôže byť na ujmu práv obvineného.“
 
-### [§ 22](01-chapter.md)
+### [§ 20](01-chapter.md)
 
-- *NSS SR* [31Dz/17/2022](judikatura/NSS-SR-31Dz-17-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/df34bc04-9b5a-4e77-a738-8844ae0c912f)) — 14. 9. 2022, uznesenie, citovaná pasáž
-  > „Vzťah advokáta a klienta sa však vyznačuje osobitným predpokladom dôvery medzi nimi, ktorej narušenie môže viesť až k skončeniu zastúpenia (§ 22 zákona č. 586/2003 Z. z. o advokácii v znení neskorších predpisov).“
-
-### [§ 25](01-chapter.md)
-
-- *NS SR* [3Sžo/31/2016](judikatura/NS-SR-3Sžo-31-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/00610809-aef1-4ca8-bf3d-911e3b3b7a5f)) — 16. 8. 2017, rozsudok, citovaná pasáž
-  > „Preto, ak by navrhovateľka nebola so svojou žiadosťou o poskytnutie právnej pomoci podľa zákona č. 327/2005 Z.z. úspešná, môže sa o právnu pomoc v jej veci uchádzať priamo u advokáta. Je namieste upozornenie, že bezplatné poskytnutie právnej pomoci je pre advokáta len možnosťou a záleží výlučne od jeho osobného rozhodnutia, či takéto zastupovanie prijme, pretože v takomto prípade mu nevzniká nárok na odmenu hradenú štátom (§ 25 zákona č. 586/2003 Z.z.).“
+- *NS SR* [1Sžso/59/2013](judikatura/NS-SR-1Sžso-59-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/cb4afd0f-1b1a-43fb-ac07-cd736556f0ae)) — 18. 11. 2014, rozsudok, citovaná pasáž
+  > „Z uvedených právnych noriem ako aj z nasl. ustanovení § 20 a 21 zák. č. 586/2003 Z.z. vyplýva, že advokát po vydaní oprávnenia na výkon advokácie je povinný vždy, s výnimkou zákonných prekážok, poskytovať kedykoľvek a komukoľvek svoje právne služby v medziach definície pojmu výkon advokácie, a s týmto stavom je spojené legálne očakávanie, že za túto činnosť bude poberať zákonom regulovanú odmenu (§ 24 ods. 1 zák. č. 586/2003 Z.z.).“
 
 ### [§ 27](02-chapter.md)
 
 - *NS SR* [7Sžo/178/2015](judikatura/NS-SR-7Sžo-178-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/556ad565-c7be-42dc-8a5a-b8a5e22d7346)) — 28. 6. 2017, rozsudok, citovaná pasáž
   > „Súčasne na tomto mieste považuje najvyšší súd za potrebné poukázať na ustanovenie § 9 ods. 1 písm. d/ zákona č. 586/2003 Z.z. z ktorého vyplýva, že počas pozastavenia výkonu advokácie zaniká povinnosť advokáta podľa § 27 ods. 1 zákona č. 586/2003 Z.z., upravujúceho práve povinnosť byť poistený pre prípad zodpovednosti za škodu, a to buď formou uzavretia samostatnej poistnej zmluvy, alebo pripojením sa k hromadnej poistnej zmluve uzavretej Komorou v prospech advokátov. Za týmto účelom pod pojmom „výkon advokácie“ treba rozumieť jednu z možných foriem pripadajúcich do úvahy podľa § 12 ods. 1 menovaného zákona č. 586/2003 Z.z. Navyše aplikácia ustanovenia § 9 ods. 1 písm. d/ zákona č. 586/2003 Z.z. výlučne len na advokáta vykonávajúceho advokáciu ako fyzická osoba (§ 12 ods. 1 písm. a/) by bola diskriminačná vo vzťahu k tým advokátom, ktorí sa (podobne ako v tomto prípade) rozhodli vykonávať advokáciu nie ako fyzické osoby, ale v mene a na účet spoločnosti s ručením obmedzeným.“
 
-### [§ 56](02-chapter.md)
+### [§ 29](02-chapter.md)
 
-- *NSS SR* [10Asan/2/2021](judikatura/NSS-SR-10Asan-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/f1f07e39-ec02-4ef9-936a-5dd9a625bfd0)) — 31. 3. 2022, rozsudok, citovaná pasáž
-  > „Uloženie sankcie za konkrétne disciplinárne previnenie je závažným zásahom do sféry práv sťažovateľa, a preto si vyžaduje adekvátne a podrobné zdôvodnenie.“
+- *NS SR* [8Sžo/72/2013](judikatura/NS-SR-8Sžo-72-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/647797a8-5e90-43b3-9a9b-62a515c93edd)) — 29. 1. 2015, rozsudok, citovaná pasáž
+  > „žalobkyňa nepostupovala v súlade s ust. § 29 ods. 1 zákona č. 586/2003 Z. z. o advokácii, keď riadne a včas nezaplatila príspevok na činnosť“
   >
-  > „K uloženiu sankcie kasačný súd dodáva, že správne trestanie je založené na individualizácii sankcie vzhľadom na konkrétne okolnosti prípadu, pričom sankcia má plniť preventívnu a odstrašujúcu funkciu.“
-
-### [§ 64](02-chapter.md)
-
-- *NS SR* [5Obdo/58/2020](judikatura/NS-SR-5Obdo-58-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/cae896af-d68f-40cc-9c62-7f787f55083c)) — 7. 10. 2020, uznesenie, citovaná pasáž
-  > „Pre naplnenie požiadavky podľa ust. § 429 CSP, že dovolanie má byť spísané advokátom, je nevyhnutné listinu zároveň advokátom podpísať tak, ako to predpokladá všeobecná úprava náležitostí písomného právneho úkonu.“
-  >
-  > „Hoci citované uznesenie nie je záväznou právnou normou pre účely hodnotenia prípustnosti konania koncipienta v dovolacom konaní, aj z takéhoto prístupu samotnej Slovenskej advokátskej komory je zjavné, že akceptuje nemožnosť konania osoby bez oprávnenia na výkon advokácie v konaniach, ktoré ex lege takýto stupeň osobitného právneho zastúpenia vyžadujú. Udelenie plnej moci advokátskou spoločnosťou svojmu zamestnancovi - koncipientovi, nemôže založiť jeho oprávnenie plnohodnotne, v rovnakom rozsahu ako advokát, naplniť literu zákona výslovne formulujúcu povinnosť spísať a podpísať dovolanie advokátom.“
+  > „Zároveň odvolací súd poznamenáva, že zo strany žalobkyne išlo v danom prípade o vedomú nedbanlivosť, nakoľko jej boli známe povinnosti vyplývajúce z predpisov komory, teda aj povinnosť zaplatiť do 30. apríla kalendárneho roka povinné príspevky na činnosť komory. Tým, že si nesplnila svoju povinnosť, svojim zavinením konaním sa dopustila disciplinárneho previnenia“
 
 ### [§ 75](03-chapter.md)
 
@@ -68,6 +56,13 @@ Vyťažených bolo 26 judikatúrnych téz z 23 miestnych rozhodnutí.
   > „Zákon č. 586/2003 Z. z. umožňuje odporcovi vykonávať zmeny v postavení advokáta, a teda aj jeho vyčiarknutie zo zoznamu advokátov.“
   >
   > „Neobstojí námietka navrhovateľa, že ustanovenie § 7 ods. 1 písm. g/ zákona č. 586/2003 Z. z. sa týka len novo zapísaných advokátov po 1. januári 2004, pretože to nevyplýva ani z ustanovenia § 7 ods. 1 písm. g/, ani z prechodných ustanovení § 76 až § 82 zákona č. 586/2003 Z. z.“
+
+### [§ 78](03-chapter.md)
+
+- *NS SR* [2Sžo/44/2012](judikatura/NS-SR-2Sžo-44-2012.md) ([plný text](https://www.nsud.sk/data/att/c26/632026.c3f860.pdf)) — 18. 9. 2013, rozsudok, citovaná pasáž
+  > „Neobstojí námietka navrhovateľa, že ustanovenie § 7 ods. 1 písm. g/ zákona č. 586/2003 Z. z. sa týka len novo zapísaných advokátov po 1. januári 2004, pretože to nevyplýva ani z ustanovenia § 7 ods. 1 písm. g/, ani z prechodných ustanovení § 76 až § 82 zákona č. 586/2003 Z. z.“
+  >
+  > „Je potrebné vychádzať z obsahovej stránky pojmu „získal vysokoškolské vzdelanie druhého stupňa v študijnom odbore právo na právnickej fakulte vysokej školy v Slovenskej republike" a zohľadniac charakter, zameranie a náplň vysokoškolského štúdia, ktorým sa toto vzdelanie nadobudlo, zodpovedať otázku, či je totožnosť medzi „právnickým vzdelaním" (ktoré predpisuje zákon č. 586/2003 Z. z. a pred ním aj zákony č. 129/1991Zb. a č. 132/1990 Zb.) a vzdelaním v „študijnom odbore právo" (ktoré získal navrhovateľ).“
 
 ### [§ 18](01-chapter.md)
 
@@ -93,6 +88,13 @@ Vyťažených bolo 26 judikatúrnych téz z 23 miestnych rozhodnutí.
 
 - *NS SR* [3Sžo/31/2016](judikatura/NS-SR-3Sžo-31-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/00610809-aef1-4ca8-bf3d-911e3b3b7a5f)) — 16. 8. 2017, rozsudok, citovaná pasáž
   > „Je namieste upozornenie, že bezplatné poskytnutie právnej pomoci je pre advokáta len možnosťou a záleží výlučne od jeho osobného rozhodnutia, či takéto zastupovanie prijme, pretože v takomto prípade mu nevzniká nárok na odmenu hradenú štátom (§ 25 zákona č. 586/2003 Z.z.).“
+
+### [§ 56](02-chapter.md)
+
+- *NSS SR* [10Asan/2/2021](judikatura/NSS-SR-10Asan-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/f1f07e39-ec02-4ef9-936a-5dd9a625bfd0)) — 31. 3. 2022, rozsudok, citovaná pasáž
+  > „Uloženie sankcie za konkrétne disciplinárne previnenie je závažným zásahom do sféry práv sťažovateľa, a preto si vyžaduje adekvátne a podrobné zdôvodnenie.“
+  >
+  > „K uloženiu sankcie kasačný súd dodáva, že správne trestanie je založené na individualizácii sankcie vzhľadom na konkrétne okolnosti prípadu, pričom sankcia má plniť preventívnu a odstrašujúcu funkciu.“
 
 ### [§ 16](01-chapter.md)
 
@@ -152,3 +154,20 @@ Vyťažených bolo 26 judikatúrnych téz z 23 miestnych rozhodnutí.
   > „Ustanovenie § 11 zákona č. 586/2003 Z.z. v znení účinnom do 31.12.2012 obsahovalo len právnu úpravu, že rozhodnutia komory o nezapísaní fyzickej osoby do zoznamu advokátov, o pozastavení výkonu advokácie advokátovi a o vyčiarknutí advokáta zo zoznamu advokátov sú preskúmateľné súdom. Zákon č. 586/2003 Z.z. pred novelizáciou neupravoval, že by rozhodnutia o nezapísaní fyzickej osoby do zoznamu advokátskych koncipientov boli neprávoplatnými rozhodnutiami, voči ktorým by zákon pripúšťal podanie opravného prostriedku na súd.“
   >
   > „Uvedený právny názor a podrobná analýza právnej úpravy v ňom uvedená viedla zákonodarcu k prijatiu novely zákona o advokácii.“
+
+### [§ 22](01-chapter.md)
+
+- *NSS SR* [31Dz/17/2022](judikatura/NSS-SR-31Dz-17-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/df34bc04-9b5a-4e77-a738-8844ae0c912f)) — 14. 9. 2022, uznesenie, citovaná pasáž
+  > „Vzťah advokáta a klienta sa však vyznačuje osobitným predpokladom dôvery medzi nimi, ktorej narušenie môže viesť až k skončeniu zastúpenia (§ 22 zákona č. 586/2003 Z. z. o advokácii v znení neskorších predpisov).“
+
+### [§ 64](02-chapter.md)
+
+- *NS SR* [5Obdo/58/2020](judikatura/NS-SR-5Obdo-58-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/cae896af-d68f-40cc-9c62-7f787f55083c)) — 7. 10. 2020, uznesenie, citovaná pasáž
+  > „Pre naplnenie požiadavky podľa ust. § 429 CSP, že dovolanie má byť spísané advokátom, je nevyhnutné listinu zároveň advokátom podpísať tak, ako to predpokladá všeobecná úprava náležitostí písomného právneho úkonu.“
+  >
+  > „Hoci citované uznesenie nie je záväznou právnou normou pre účely hodnotenia prípustnosti konania koncipienta v dovolacom konaní, aj z takéhoto prístupu samotnej Slovenskej advokátskej komory je zjavné, že akceptuje nemožnosť konania osoby bez oprávnenia na výkon advokácie v konaniach, ktoré ex lege takýto stupeň osobitného právneho zastúpenia vyžadujú. Udelenie plnej moci advokátskou spoločnosťou svojmu zamestnancovi - koncipientovi, nemôže založiť jeho oprávnenie plnohodnotne, v rovnakom rozsahu ako advokát, naplniť literu zákona výslovne formulujúcu povinnosť spísať a podpísať dovolanie advokátom.“
+
+### [§ 25](01-chapter.md)
+
+- *NS SR* [3Sžo/31/2016](judikatura/NS-SR-3Sžo-31-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/00610809-aef1-4ca8-bf3d-911e3b3b7a5f)) — 16. 8. 2017, rozsudok, citovaná pasáž
+  > „Preto, ak by navrhovateľka nebola so svojou žiadosťou o poskytnutie právnej pomoci podľa zákona č. 327/2005 Z.z. úspešná, môže sa o právnu pomoc v jej veci uchádzať priamo u advokáta. Je namieste upozornenie, že bezplatné poskytnutie právnej pomoci je pre advokáta len možnosťou a záleží výlučne od jeho osobného rozhodnutia, či takéto zastupovanie prijme, pretože v takomto prípade mu nevzniká nárok na odmenu hradenú štátom (§ 25 zákona č. 586/2003 Z.z.).“
