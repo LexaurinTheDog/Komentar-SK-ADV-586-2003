@@ -463,6 +463,20 @@ Aktívnu legitimáciu na podanie návrhu na začatie disciplinárneho konania m�
   >
   > „žiadne iné oprávnenia vo vzťahu k vyvodzovaniu disciplinárnej zodpovednosti advokátov. 8. Disciplinárna zodpovednosť advokátov je vyvodzovaná výlučne orgánmi Slovenskej advokátskej komory (§ 58 - 59 zákona o advokácii), pričom rozhodnutia sú preskúmavané nezávislými súdmi.“
 
+**Judikatúra k § 58 ods. 2**
+
+Pri posudzovaní včasnosti návrhu treba odlíšiť, kedy sa navrhovateľ dozvedel o konkrétnom previnení a kedy sa skončilo konanie, prípadne udržiavanie protiprávneho stavu. Pri čítaní starších rozhodnutí je podstatná zmena lehoty. V [znení z roku 2012](https://www.slov-lex.sk/static/SK/ZZ/2003/586/20120101.html#paragraf-58) bola subjektívna lehota šesťmesačná. [Od 1. januára 2013](https://www.slov-lex.sk/static/SK/ZZ/2003/586/20130101.html#paragraf-58) je v odseku 2 uvedených deväť mesiacov. Objektívna lehota zostala dvojročná.
+
+- **Vedomosť o zmluve a vedomosť o jej plnení.** NS SR v rozsudku 3Sž/13/2011 z 10. mája 2012 ([ECLI:SK:NSSR:2012:9011010087.3](https://obcan.justice.sk/content/public/item/4e838638-3ccc-40b9-96af-23b54206013b)) spojil začiatok objektívnej lehoty pri trvajúcom porušovaní povinností so skončením pracovného pomeru koncipienta 31. decembra 2009. Subjektívna lehota začala podľa súdu plynúť 8. apríla 2010, keď komora dostala vyjadrenie o skutočnom priebehu praxe. Súd zrušil výroky o opatrení a trovách, vo zvyšku žalobu zamietol. ÚS SR v uznesení IV. ÚS 396/2013 z 26. júna 2013 vysvetlil, prečo nestačilo skoršie predloženie zmluvy pri zápise koncipienta. Pre posúdenie skutkov bola „rozhodujúca až realizácia predmetnej pracovnej zmluvy“. Ústavnú sťažnosť odmietol.
+
+- **Ponechanie peňazí po odpadnutí účelu platby.** NS SR v rozsudku 5Sž/16/2012 z 29. októbra 2012 ([ECLI:SK:NSSR:2012:9012010119.1](https://obcan.justice.sk/content/public/item/c1fb8ed3-9bc4-49c4-99d9-77ed3c70276a)) vychádzal z toho, že advokát si po oslobodení klientky od súdnych poplatkov ponechal peniaze určené na ich úhradu. Súd použil analógiu s trvácim trestným činom podľa § 122 ods. 12 Trestného zákona a upozornil na chybný odkaz na odsek 10 o pokračovacom trestnom čine. „Ešte 14. februára 2011 teda pretrvával protiprávny stav“ a súd od tohto dňa počítal objektívnu lehotu. Návrh doručený 21. júna 2010 tak predchádzal jej začiatku. Po doručení sťažnosti komore 7. apríla 2010 bola zachovaná aj vtedajšia šesťmesačná lehota. Žalobu súd zamietol. ÚS SR v uznesení I. ÚS 342/2013 z 29. mája 2013 sťažnosť odmietol. V bode 17 sa zaoberal najmä možnosťou obhajoby pri konaní v neprítomnosti advokáta. Samostatný výklad začiatku lehoty tam nepodal.
+
+- **Sporné skutkové okolnosti.** V rozsudku 4Sžo/62/2014 z 1. júla 2015 ([ECLI:SK:NSSR:2015:3013200428.1](https://obcan.justice.sk/content/public/item/cb9be2ca-8f44-4882-afa6-4bfc00ad998f)) NS SR zrušil obe disciplinárne rozhodnutia a vec vrátil na ďalšie konanie. Vyžadoval vypočutie sťažovateľa ako svedka a výslovné posúdenie námietky premlčania. Zo zrušenia rozhodnutí preto nemožno vyvodiť, že návrh už súd považoval za oneskorený.
+
+- **Podanie návrhu a čas na rozhodnutie.** NS SR v rozsudku 6Asan/4/2018 zo 7. augusta 2019 ([ECLI:SK:NSSR:2019:1016201488.1](https://obcan.justice.sk/content/public/item/232a688c-af1b-4e97-9144-a09c46b50432)), body 73 až 79, odmietol v tejto veci prevziať aj hmotnoprávnu lehotu podľa § 20 ods. 1 zákona o priestupkoch. Pri návrhu podanom ku koncu dvojročnej lehoty podľa odseku 2 by súbežné uplatnenie oboch lehôt mohlo znemožniť rozhodnutie o včas podanom návrhu. Kasačnú sťažnosť zamietol.
+
+- **Účinky podpisu faksimile.** NSS SR v rozsudku 5Asan/17/2019 z 28. októbra 2021 ([ECLI:SK:NSSSR:2021:5018200375.1](https://obcan.justice.sk/content/public/item/26ce0bb2-ef19-4d41-a32f-67c52f9a5c07)), body 25 až 29, vychádzal z vtedajších náležitostí návrhu a z toho, že predseda revíznej komisie nespochybnil svoju vôľu návrh podať. Podľa súdu predseda „mohol svoj návrh podpísať aj faksimile a takto podpísaný návrh spôsoboval právne účinky“. Pri posudzovaní včasnosti súd porovnal doručenie výzvy na vyjadrenie 21. januára 2013 s podaním návrhu 8. augusta 2013. Kasačnú sťažnosť zamietol. Použitie týchto dátumov v konkrétnej veci neznamená, že subjektívna lehota vždy začína doručením výzvy advokátovi.
+
 ### § 59
 
 > (1) Proti rozhodnutiu disciplinárneho senátu môže disciplinárne obvinený alebo navrhovateľ podať do 15 dní odo dňa doručenia rozhodnutia odvolanie. Odvolanie sa podáva disciplinárnej komisii a má odkladný účinok.
@@ -521,6 +535,10 @@ Návrh na zápis do zoznamu advokátskych koncipientov nepodáva samotný uchád
 
 Minimálne obsahové nároky na prax advokátskeho koncipienta
 
+**Význam zahladeného odsúdenia pri uchádzaní sa o zápis.** V spore o vyčiarknutie už zapísaného koncipienta sa Najvyšší súd vyjadril aj k podmienkam vstupu do profesie. Podľa súdu mala komora pri posudzovaní uchádzača zohľadniť aj zahladené odsúdenia dostupné v odpise registra trestov. Tento záver súd spojil s požiadavkami na osobnostné a morálne vlastnosti budúceho advokáta. O konkrétnej žiadosti o nový zápis v tejto veci nerozhodoval.
+
+*NS SR, rozsudok zo dňa 31. 1. 2018, [2Sžo/20/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=140183), ECLI:SK:NSSR:2018:6015200557.1.*
+
 ### § 62a
 
 > (1) Priebeh praxe advokátskeho koncipienta sa vyznačuje vo výkaze praxe, ktorý advokátskemu koncipientovi vydá komora pri prvom zápise do zoznamu advokátskych koncipientov. Advokátsky koncipient je povinný vrátiť komore výkaz praxe spolu s preukazom advokátskeho koncipienta. Komora odovzdá advokátskemu koncipientovi výkaz praxe advokátskeho koncipienta a preukaz advokátskeho koncipienta pri každom ďalšom zápise do zoznamu advokátskych koncipientov.
@@ -544,6 +562,10 @@ Výkaz praxe je kľúčovým evidenčným nástrojom, ktorý dokumentuje reálny
 > (2) Ustanovenia § 7, 8, 10 a 28 platia primerane aj pre advokátskeho koncipienta.
 
 Vzhľadom na to, že status advokátskeho koncipienta je zákonom viazaný na existenciu pracovného pomeru s oprávneným zamestnávateľom (§ 62 ods. 1 písm. d)), skončenie tohto pracovného pomeru automaticky vedie k vyčiarknutiu zo zoznamu, a to priamo ku dňu skončenia pracovného pomeru — nejde teda o samostatné disciplinárne alebo správne konanie, ale o priamy dôsledok zániku podmienky, na ktorej bol zápis založený. V praxi to znamená, že koncipient, ktorý zmení zamestnávateľa, musí zabezpečiť nový zápis (na návrh nového zamestnávateľa) nadväzujúci na predchádzajúcu prax, ak si chce zachovať kontinuitu prípravy na advokátsku skúšku. Odsek 2 rozširuje na advokátskeho koncipienta primerané použitie viacerých ustanovení platných inak pre advokáta — § 7 a 8 (vyčiarknutie a pozastavenie výkonu z iných dôvodov, napr. straty spôsobilosti na právne úkony či odsúdenia za úmyselný trestný čin), § 10 (pravdepodobne povinnosť mlčanlivosti a súvisiace inštitúty) a § 28 (oznamovacie povinnosti voči komore). Táto odkazová technika zabezpečuje, že aj koncipient — hoci ešte nie je plnohodnotným advokátom — podlieha obdobnému režimu dohľadu a povinností ako advokát, primerane k svojmu postaveniu.
+
+**Primerané použitie dôvodu vyčiarknutia na koncipienta.** Žalobca bol v čase spáchania úmyselného trestného činu už zapísaný v zozname advokátskych koncipientov. Pri preskúmaní jeho vyčiarknutia Najvyšší súd cez odsek 2 použil dôvod upravený pre advokátov vo vtedajšom § 7 ods. 1 písm. d). Právoplatné odsúdenie za úmyselný trestný čin podľa súdu zakladalo povinnosť komory vyčiarknuť žalobcu zo zoznamu koncipientov.
+
+*NS SR, rozsudok zo dňa 31. 1. 2018, [2Sžo/20/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=140183), ECLI:SK:NSSR:2018:6015200557.1.*
 
 ### § 64
 
