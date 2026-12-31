@@ -167,6 +167,14 @@ Odseky 3 a 4 definujú neurčité pojmy „bezúhonnosť“ a „spoľahlivosť�
 - *NS SR* [2Sžo/44/2012](https://www.nsud.sk/data/att/c26/632026.c3f860.pdf) — 18. 9. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-44-2012.md)
   > „Jednou z podmienok pre zápis kandidáta do zoznamu komerčných právnikov a advokátov, relevantnou pre predmetné preskúmavacie konanie, bolo získanie vysokoškolského vzdelania druhého stupňa v študijnom odbore právo na právnickej fakulte v Slovenskej republike alebo uznanie právnického vzdelania získaného na vysokej škole v zahraničí (§ 5 písm. b/ zákona č. 129/1991 Zb., § 3 ods. 1 písm. b/ zákona č. 132/1990 Zb., § 3 ods. 1 písm. b/ zákona č. 586/2003 Z. z.). Z uvedeného jednoznačne vyplýva, že citované zákony upravovali podmienky dosiahnutia vzdelania identicky, bez akýchkoľvek odchýlok.“
 
+**Čo možno vyčítať z odpisu registra trestov.** Pri preskúmaní vyčiarknutia advokátskeho koncipienta Najvyšší súd vysvetlil význam vtedajšej požiadavky preukazovať bezúhonnosť odpisom registra trestov. Samotný negatívny výpis podľa súdu nestačil. Pri posúdení spoľahlivosti žalobcu súd prihliadol aj na okolnosti jeho konania, ktoré spochybnili, či bude čestne a svedomito plniť povinnosti koncipienta a neskôr advokáta.
+
+*NS SR, rozsudok zo dňa 31. 1. 2018, [2Sžo/20/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=140183), ECLI:SK:NSSR:2018:6015200557.1.*
+
+**Bezúhonnosť pri odsúdení za nepriamu korupciu.** Pri rozhodovaní o návrhu na zákaz výkonu advokácie najvyšší súd poukázal na vtedajší odsek 3. Pri nepriamej korupcii sa podľa neho na účely bezúhonnosti prihliadalo na odsúdenie aj po jeho zahladení. Ďalší trest zákazu činnosti súd v tejto veci neuložil. V odôvodnení je uvedené číslo 586/2002 Z. z., citovaný text však zodpovedá § 3 ods. 3 zákona č. 586/2003 Z. z. v znení účinnom 20. mája 2020.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
 ### § 4
 
 > (1)
@@ -286,6 +294,10 @@ Ustanovenie upravuje dôvody vyčiarknutia zo zoznamu advokátov — teda zánik
 
 Odsek 2 dopĺňa fakultatívny dôvod — právoplatné odsúdenie za akýkoľvek (nielen úmyselný) trestný čin dáva komore možnosť, nie povinnosť, advokáta vyčiarknuť, pričom sa tým nedotýka kogentného dôvodu podľa odseku 1 písm. d) pri úmyselných trestných činoch. Odsek 3 stanovuje jednoročnú prekluzívnu lehotu na rozhodnutie o vyčiarknutí z dôvodu dodatočne zistenej vady zápisu (počítanú od zistenia dôvodu), okrem najzávažnejších podmienok týkajúcich sa spôsobilosti, vzdelania a bezúhonnosti, pri ktorých táto lehota neplatí — teda tieto najzávažnejšie vady možno namietať kedykoľvek, čo zdôrazňuje verejný záujem na dodržiavaní základných predpokladov výkonu povolania.
 
+**Zaplatenie peňažného trestu a vyčiarknutie zo zoznamu.** Koncipient namietal, že zaplatením peňažného trestu nastali účinky zahladenia odsúdenia. Najvyšší súd pri preskúmaní rozhodnutia komory zo 16. januára 2015 vychádzal z právoplatného odsúdenia za úmyselný trestný čin. Podľa súdu komora pri použití vtedajšieho § 7 ods. 1 písm. d) v spojení s § 63 ods. 2 nemusela bližšie skúmať, či odsúdenie bolo zahladené. Súd potvrdil rozsudok, ktorým krajský súd žalobu zamietol.
+
+*NS SR, rozsudok zo dňa 31. 1. 2018, [2Sžo/20/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=140183), ECLI:SK:NSSR:2018:6015200557.1.*
+
 ### § 8
 
 > (1)
@@ -316,6 +328,10 @@ Odsek 2 upravuje fakultatívne dôvody pozastavenia, pri ktorých má komora dis
   >
   > „odôvodnené iba strohou rekapituláciou skutkových zistení a citáciou ustanovení zákona, na základe ktorých rozhodla, bez uvedenia bližších dôvodov, ktoré ju viedli k záveru o dôvodnosti a nutnosti pozastavenia výkonu činnosti advokátskeho koncipienta, je nepreskúmateľné. II. Pokiaľ z dôvodov rozhodnutia Slovenskej advokátskej komory nevyplýva, čo ju viedlo k rozhodnutiu o pozastavení výkonu činnosti advokátskeho koncipienta, keď nie je zrejmé, či vôbec existovali kritéria, ktoré posudzovala pri úvahe o využití tohto oprávnenia a akým spôsobom ich vyhodnotila, ako vyhodnotila dotknutú osobu, povahu skutku, ktorý sa mu kladie za vinu a ako sa vysporiadala s jeho obhajobou, potom je takéto rozhodnutie nepreskúmateľné pre nedostatok dôvodov.“
   *Poznámka:* Ide o citáciu právnych viet judikátu R 35/2017 (NS SR sp. zn. 10 Sžo 323/2015), ktorý kasačný súd v ďalšom texte rozhodnutia bližšie vykladá.
+
+**Rozpor medzi výrokom a odôvodnením pri pozastavení výkonu advokácie.** Výrok označoval ods. 1 písm. b), kým komora tvrdila, že chcela použiť ods. 2 písm. b). Najvyšší súd nenašiel v odôvodnení oporu pre takú opravu. Ani opravné uznesenie nevysvetľovalo právny základ postupu. Rozhodnutie komory zrušil pre nezrozumiteľnosť a vec jej vrátil.
+
+*NS SR, rozsudok zo dňa 8. 2. 2011, [3Sžo 257/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=1158).*
 
 ### § 9
 
@@ -513,6 +529,10 @@ Odsek 2 upravuje konanie konateľov-advokátov v mene a na účet spoločnosti s
 
 Odsek 6 ukladá oznamovaciu povinnosť o sídle spoločnosti obdobnú § 12 ods. 4, a odsek 7 podrobuje spoločnosť s ručením obmedzeným primeranej aplikácii ustanovení § 18 až § 29 rovnako ako pri verejnej obchodnej a komanditnej spoločnosti — profesijné povinnosti (mlčanlivosť, odborná starostlivosť, odmena, zodpovednosť za škodu) sa teda uplatňujú jednotne bez ohľadu na zvolenú organizačnú formu výkonu advokácie.
 
+**Dedič bez postavenia advokáta.** Najvyšší súd overil v spise aj v zozname Slovenskej advokátskej komory, že dedička nebola advokátkou. Obchodný podiel v advokátskej spoločnosti s ručením obmedzeným preto na ňu nemohol prejsť. Súd rozlíšil uvoľnenie obchodného podielu a právo dediča na vyplatenie vyrovnacieho podielu (body 14 a 18).
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
+
 ### § 16
 
 > Zastúpenie advokáta
@@ -540,6 +560,16 @@ Odsek 3 stanovuje dôležitú poistku v prospech klienta — akékoľvek zastúp
   > „Z ustanovení zákona o advokácii vyplýva, že advokáta pri jednotlivých úkonoch môže zastúpiť okrem iného advokáta a advokátskeho koncipienta, aj iný zamestnanec advokáta (§ 16 ods. 2 zákona č. 586/2003 Z.z. o advokácii) avšak nie v celom rozsahu. Zastúpenie advokáta zamestnancom je limitované už priamo v zákone o advokácii, ktorý nepripúšťa, aby odborný zamestnanec zastupoval klienta pred súdom, prokuratúrou alebo orgánom verejnej správy (§ 65 ods. 2 veta za bodkočiarkou).“
 - *NS SR* [5Obo/4/2022](https://obcan.justice.sk/content/public/item/d527ab47-0919-4035-b388-5b0bc32f377b) — 8. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obo-4-2022.md)
   > „Žiada sa len dodať, že podľa § 18 ods. 2 uvedeného zákona o advokácii je advokát povinný pri výkone advokácie postupovať s odbornou starostlivosťou, ktorou sa rozumie, že koná čestne, svedomito, primeraným spôsobom a dôsledne využíva všetky právne prostriedky a uplatňuje v záujme klienta všetko, čo podľa svojho presvedčenia považuje za prospešné. Pritom dbá na účelnosť a hospodárnosť poskytovaných právnych služieb. Tým je podľa odvolacieho súdu v prípade zastupovania klienta v civilnom sporovom konaní potrebné rozumieť aj včasné zabezpečenie substitučného zastúpenia na súdne pojednávanie.“
+
+<a name="jud-sk-16-podpis-c4353"></a>
+
+**Hranice zastúpenia zamestnancom pri dovolaní.** Plénum odlíšilo všeobecnú možnosť zastúpenia pri jednotlivých úkonoch podľa odseku 2 od osobitnej požiadavky, aby dovolanie spísal advokát. Pri dovolaní dalo prednosť § 429 ods. 1 CSP. Plénum považovalo za ústavne prípustné odmietnutie dovolania odoslaného z elektronickej schránky advokáta, ktoré svojím kvalifikovaným elektronickým podpisom autorizoval na to poverený zamestnanec advokáta. V rozhodnutí 5Cdo/15/2024 citovanom vyššie išlo o inú situáciu. Odpor proti platobnému rozkazu podpísala iná advokátka a najvyšší súd posudzoval jej oprávnenie podľa úpravy platnej pri podaní odporu v roku 2021.
+
+*ÚS SR, uznesenie pléna [PLz. ÚS 3/2025](https://www.ustavnysud.sk/docDownload/1a99d063-757d-4789-8afd-032745c045f6) zo dňa 23.06.2025, ECLI:SK:USSR:2025:PLz.US.3.2025.1, výrok a body 29 až 35.* · [Karta rozhodnutia](judikatura/US-SR-PLz-US-3-2025.md)
+
+**Zastúpenie ustanoveného obhajcu iným advokátom.** Ústavný súd pri posúdení trov zohľadnil súhlas sťažovateľa so zastúpením aj skutočnú účasť splnomocneného advokáta na úkonoch. Sťažovateľ navyše trval na komunikácii s týmto advokátom. Za vykonané úkony preto súd uznal nárok ustanoveného obhajcu na odmenu a náhrady (bod 14).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 2. 2025, [III. ÚS 118/2025](https://www.ustavnysud.sk/docDownload/126dc0a2-1d88-483d-a296-f69da0b113fa).*
 
 ### § 17
 
@@ -617,6 +647,22 @@ Odseky 6 až 8 upravujú vzťah výkonu advokácie k ochrane osobných údajov �
   > „Odkaz na ustanovenia § 18 ods. 1 a 2 zákona č. 586/2003 Z.z.“
   >
   > „považuje dovolací súd za nenáležitý, pretože z citovaných ustanovení nevyplýva povinnosť advokáta vykonávať „neodkladné úkony“. Ak mal zástupca žalobkyne na mysli ustanovenie § 33b ods. 6 Občianskeho zákonníka (ak splnomocniteľ zomrie, je splnomocnenec povinný urobiť ešte všetko, čo neznesie odklad, aby splnomocniteľ alebo jeho právny nástupca neutrpel ujmu na svojich právach), tak podľa názoru dovolacieho súdu nejde ani o tento prípad.“
+
+**Organizácia práce počas plánovanej neprítomnosti.** Obhajca zariadil preberanie súdnych zásielok, no napriek informácii o doručení uznesenia nezabezpečil včasné podanie sťažnosti. Najvyšší súd pri posúdení dôležitého dôvodu na navrátenie lehoty poukázal aj na ochranu záujmov klienta a povinnosť postupovať s odbornou starostlivosťou. Žiadosti nevyhovel.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 3. 2018, [2Tost/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=77901), ECLI:SK:NSSR:2018:9516100014.2.*
+
+**Rozsah splnomocnenia a petit sťažnosti.** Splnomocnenie pokrývalo uznesenie najvyššieho súdu, kým petit smeroval proti rozhodnutiu a postupu krajského súdu. Ústavný súd poukázal na povinnosti advokáta a vysvetlil, prečo nemusel nedostatok odstrániť z úradnej povinnosti. Sťažnosť odmietol podľa vtedajšieho § 25 ods. 2 zákona č. 38/1993 Z. z. (body 13 až 16).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 8. 2018, [I. ÚS 271/2018](https://www.ustavnysud.sk/docDownload/b2fea25c-41e6-4e10-804c-5d1bec52724b).*
+
+**Zodpovednosť advokáta za obsah sťažnosti.** Pri nesúlade medzi petitom a odôvodnením Ústavný súd zdôraznil povinnosť advokáta dôsledne využiť právne prostriedky na ochranu klienta. Za právnu zástupkyňu nemohol doplniť chýbajúce skutkové vysvetlenie zásahu do označeného práva. Sťažnosť odmietol aj pre nesplnenie predpísaných náležitostí (body 7 až 9 a 13).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 2. 2017, [III. ÚS 108/2017](https://www.ustavnysud.sk/docDownload/8dca3d64-6c46-49f9-b822-cba7ca2530b2).*
+
+**Zastúpenie pri odôvodnení ústavnej sťažnosti.** Ústavný súd spojil povinnosť advokáta dôsledne využívať právne prostriedky s požiadavkou pripraviť sťažnosť spôsobilú aj na prijatie na ďalšie konanie. Chýbajúce zdôvodnenie zásahu do vlastníckeho práva za zastúpených sťažovateľov sám nedopĺňal (body 27 až 30).
+
+*Ústavný súd SR, uznesenie zo dňa 30. 10. 2019, [II. ÚS 301/2019](https://www.ustavnysud.sk/docDownload/6893dd36-a732-4f6b-9313-974633e8e13b).*
 
 ### § 19
 
@@ -747,6 +793,14 @@ Odsek 7 zdôrazňuje, že mlčanlivosť je časovo neobmedzená a trvá aj po po
   > „Takýto vzťah je veľmi úzky. Klient k advokátovi spravidla pristupuje s dôverou, zveruje sa mu. Na druhej strane advokát má voči klientovi viaceré povinnosti. Príkladom je povinnosť zachovávať mlčanlivosť, ktorú má osoba v zmysle § 23 ods. 7 zákona č. 586/2003 Z.z. o advokácii“
   >
   > „v účinnom znení aj po ukončení takejto činnosti.“
+
+**Vzťah odsekov 3 a 9 pri výsluchu advokáta.** V uznesení z roku 2012 najvyšší súd skúmal, či advokát mohol ešte prekaziť čin, o ktorom sa dozvedel pri výkone obhajoby. Odsek 9 podľa súdu neumožňoval výsluch len preto, že už spáchaný čin podliehal oznamovacej povinnosti. Súd prvého stupňa mal zákaz výsluchu posúdiť sám.
+
+*NS SR, uznesenie z 21. 8. 2012, [2 To 1/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25211).*
+
+Pri ďalšom rozhodovaní v tej istej veci najvyšší súd vysvetlil význam slov „ak usúdi“ v odseku 3. Advokát vyhlásil, že by mlčanlivosť zachoval aj po pozbavení tejto povinnosti všetkými klientmi, aby im nepoškodil. Úsudok o neprospechu klienta patril advokátovi. Súd prvého stupňa preto podľa najvyššieho súdu správne konštatoval prekážku jeho výsluchu. Odvolanie prokurátora najvyšší súd zamietol.
+
+*NS SR, rozsudok z 25. 2. 2014, [2To/12/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=168672), ECLI:SK:NSSR:2014:9511100016.1.*
 
 ### § 24
 
