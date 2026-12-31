@@ -29,6 +29,11 @@ Vyťažených bolo 29 judikatúrnych téz z 25 miestnych rozhodnutí.
 - *NS SR* [1Sžso/59/2013](judikatura/NS-SR-1Sžso-59-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/cb4afd0f-1b1a-43fb-ac07-cd736556f0ae)) — 18. 11. 2014, rozsudok, citovaná pasáž
   > „Z uvedených právnych noriem ako aj z nasl. ustanovení § 20 a 21 zák. č. 586/2003 Z.z. vyplýva, že advokát po vydaní oprávnenia na výkon advokácie je povinný vždy, s výnimkou zákonných prekážok, poskytovať kedykoľvek a komukoľvek svoje právne služby v medziach definície pojmu výkon advokácie, a s týmto stavom je spojené legálne očakávanie, že za túto činnosť bude poberať zákonom regulovanú odmenu (§ 24 ods. 1 zák. č. 586/2003 Z.z.).“
 
+### [§ 22](01-chapter.md)
+
+- *NSS SR* [31Dz/17/2022](judikatura/NSS-SR-31Dz-17-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/df34bc04-9b5a-4e77-a738-8844ae0c912f)) — 14. 9. 2022, uznesenie, citovaná pasáž
+  > „Vzťah advokáta a klienta sa však vyznačuje osobitným predpokladom dôvery medzi nimi, ktorej narušenie môže viesť až k skončeniu zastúpenia (§ 22 zákona č. 586/2003 Z. z. o advokácii v znení neskorších predpisov).“
+
 ### [§ 27](02-chapter.md)
 
 - *NS SR* [7Sžo/178/2015](judikatura/NS-SR-7Sžo-178-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/556ad565-c7be-42dc-8a5a-b8a5e22d7346)) — 28. 6. 2017, rozsudok, citovaná pasáž
@@ -154,11 +159,6 @@ Vyťažených bolo 29 judikatúrnych téz z 25 miestnych rozhodnutí.
   > „Ustanovenie § 11 zákona č. 586/2003 Z.z. v znení účinnom do 31.12.2012 obsahovalo len právnu úpravu, že rozhodnutia komory o nezapísaní fyzickej osoby do zoznamu advokátov, o pozastavení výkonu advokácie advokátovi a o vyčiarknutí advokáta zo zoznamu advokátov sú preskúmateľné súdom. Zákon č. 586/2003 Z.z. pred novelizáciou neupravoval, že by rozhodnutia o nezapísaní fyzickej osoby do zoznamu advokátskych koncipientov boli neprávoplatnými rozhodnutiami, voči ktorým by zákon pripúšťal podanie opravného prostriedku na súd.“
   >
   > „Uvedený právny názor a podrobná analýza právnej úpravy v ňom uvedená viedla zákonodarcu k prijatiu novely zákona o advokácii.“
-
-### [§ 22](01-chapter.md)
-
-- *NSS SR* [31Dz/17/2022](judikatura/NSS-SR-31Dz-17-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/df34bc04-9b5a-4e77-a738-8844ae0c912f)) — 14. 9. 2022, uznesenie, citovaná pasáž
-  > „Vzťah advokáta a klienta sa však vyznačuje osobitným predpokladom dôvery medzi nimi, ktorej narušenie môže viesť až k skončeniu zastúpenia (§ 22 zákona č. 586/2003 Z. z. o advokácii v znení neskorších predpisov).“
 
 ### [§ 64](02-chapter.md)
 
